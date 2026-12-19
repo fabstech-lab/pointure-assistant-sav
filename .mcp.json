@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "pointure": {"command": "uv", "args": ["run", "--quiet", "python", "-m", "pointure.server"]}
+  }
+}

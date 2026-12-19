@@ -1,0 +1,18 @@
+{
+  "enableAllProjectMcpServers": true,
+  "permissions": {
+    "allow": [
+      "mcp__pointure__getOrder",
+      "mcp__pointure__trackDelivery",
+      "mcp__pointure__searchPolicy",
+      "mcp__pointure__createSupportTicket",
+      "mcp__pointure__requestRefund"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {"matcher": "mcp__pointure__requestRefund",
+       "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/hooks/plafond-remboursement.py\""}]}
+    ]
+  }
+}

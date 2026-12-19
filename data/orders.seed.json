@@ -1,0 +1,14 @@
+{
+  "4528": {"id": "4528", "client": "Julien M.", "email": "julien.m@example.com", "date": "2026-12-01",
+           "articles": [{"ref": "PT-RUN-042", "nom": "Baskets Trail Aube, taille 43", "prix": 129.00}],
+           "total": 129.00, "statut": "expédiée", "transporteur": "ColisExpress", "suivi": "CE-77841209",
+           "livraison_prevue": "2026-12-05", "rembourse": 0},
+  "4531": {"id": "4531", "client": "Sarah L.", "email": "sarah.l@example.com", "date": "2026-12-10",
+           "articles": [{"ref": "PT-CITY-007", "nom": "Mocassins Ville, taille 38", "prix": 79.00}],
+           "total": 79.00, "statut": "expédiée", "transporteur": "ColisExpress", "suivi": "CE-77901133",
+           "livraison_prevue": "2026-12-19", "rembourse": 0},
+  "4540": {"id": "4540", "client": "Karim B.", "email": "karim.b@example.com", "date": "2026-12-15",
+           "articles": [{"ref": "PT-KID-019", "nom": "Bottes Pluie Enfant, taille 30", "prix": 35.00}],
+           "total": 35.00, "statut": "en préparation", "transporteur": null, "suivi": null,
+           "livraison_prevue": "2026-12-22", "rembourse": 0}
+}

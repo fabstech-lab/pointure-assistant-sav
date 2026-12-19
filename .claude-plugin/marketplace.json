@@ -1,0 +1,5 @@
+{
+  "name": "pointure",
+  "owner": {"name": "Fabs (fabstech)"},
+  "plugins": [{"name": "pointure-sav", "source": "./", "description": "Assistant SAV de la boutique fictive Pointure : MCP, skill, hook."}]
+}

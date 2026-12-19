@@ -1,0 +1,7 @@
+.venv/
+.chroma/
+__pycache__/
+data/orders.json
+data/tickets.json
+data/remboursements.json
+evals/runs/

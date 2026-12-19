@@ -1,0 +1,9 @@
+{
+  "name": "pointure-sav",
+  "version": "1.0.0",
+  "description": "L'assistant du service client de Pointure (boutique fictive) : serveur MCP de la boutique, skill de remboursement, hook qui exige une validation humaine au-delà de 100 €.",
+  "author": {"name": "Fabs (fabstech)"},
+  "mcpServers": {
+    "pointure": {"command": "uv", "args": ["run", "--quiet", "--directory", "${CLAUDE_PLUGIN_ROOT}", "python", "-m", "pointure.server"]}
+  }
+}

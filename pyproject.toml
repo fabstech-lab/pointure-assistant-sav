@@ -1,0 +1,13 @@
+[project]
+name = "pointure"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastembed>=0.10.0",
+    "mcp[cli]>=2.4.0",
+    "numpy>=2.4.6",
+    "tiktoken>=0.14.0",
+]
