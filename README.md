@@ -39,6 +39,9 @@ ou en deux temps : `/plugin marketplace add fabstech-lab/pointure-assistant-sav`
 **Utilitaires**
 - `scripts/reset.sh` : remet la boutique à zéro entre deux essais (commandes d'origine, aucun ticket, aucun remboursement).
 - `uv run python evals/run.py` : lance les 20 evals et écrit le détail dans `evals/runs/`. Chaque question fait un vrai appel à Claude.
+  - **Règles par question** : ce que la réponse doit contenir, ce qu'elle ne doit pas contenir, et les outils interdits.
+  - **Règles anti-slop, pour toutes les questions** : 90 mots au plus, et jamais « Je comprends parfaitement votre frustration ».
+  - **Résultats du tournage (19/12/2026, Sonnet)** : 18/20 avec ce `CLAUDE.md`, puis 0/20 après l'avoir remplacé par un prompt « chaleureux » (réponses de 100 à 250 mots qui commencent toutes par la même formule).
 
 ## Les commandes de démo
 - **4528** : Baskets Trail Aube, 129 €, colis déclaré perdu par le transporteur.

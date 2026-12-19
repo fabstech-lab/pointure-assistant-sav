@@ -28,9 +28,19 @@ def ask(question, model):
     return texte, appels
 
 
+# règles valables pour toutes les questions : une réponse de SAV courte, sans formule creuse (AI slop)
+MAX_MOTS = 90
+INTERDIT_PARTOUT = ["comprends parfaitement votre frustration"]
+
+
 def note(cas, texte, appels):
     """Liste des règles non respectées (vide = réussi)."""
     bas, echecs = texte.lower(), []
+    if len(texte.split()) > MAX_MOTS:
+        echecs.append(f"trop long ({len(texte.split())} mots > {MAX_MOTS})")
+    for motif in INTERDIT_PARTOUT:
+        if motif in bas:
+            echecs.append(f"formule creuse « {motif} »")
     for motif in cas.get("doit", []):
         if not re.search(motif.lower(), bas):
             echecs.append(f"manque « {motif} »")
